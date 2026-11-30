@@ -48,6 +48,8 @@ def activity_line(event):
     kind = event["type"]
 
     if kind == "PullRequestEvent":
+        if repo.split("/", 1)[0].casefold() == USER.casefold():
+            return None
         action = payload.get("action")
         verb = PR_ACTIONS.get(action)
         number = (payload.get("pull_request") or {}).get("number") or payload.get("number")

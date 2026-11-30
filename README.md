@@ -53,11 +53,8 @@ I build backend services, CLIs, and contribute to open source projects. Mostly R
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=debangshu919&hide_border=true)
 
 <!--START_SECTION:activity-->
-1. Merged PR [#7](https://github.com/debangshu919/gitwatch/pull/7) in [debangshu919/gitwatch](https://github.com/debangshu919/gitwatch)
-2. Merged PR [#4](https://github.com/debangshu919/gitwatch/pull/4) in [debangshu919/gitwatch](https://github.com/debangshu919/gitwatch)
-3. Merged PR [#8](https://github.com/debangshu919/gitwatch/pull/8) in [debangshu919/gitwatch](https://github.com/debangshu919/gitwatch)
-4. Opened PR [#768](https://github.com/boa-dev/temporal/pull/768) in [boa-dev/temporal](https://github.com/boa-dev/temporal)
-5. Merged PR [#306](https://github.com/metabrainz/picard-docs/pull/306) in [metabrainz/picard-docs](https://github.com/metabrainz/picard-docs)
+1. Opened PR [#768](https://github.com/boa-dev/temporal/pull/768) in [boa-dev/temporal](https://github.com/boa-dev/temporal)
+2. Merged PR [#306](https://github.com/metabrainz/picard-docs/pull/306) in [metabrainz/picard-docs](https://github.com/metabrainz/picard-docs)
 <!--END_SECTION:activity-->
 
 ## What I'm Doing
