@@ -56,8 +56,6 @@ I build backend services, CLIs, and contribute to open source projects. Mostly R
 1. Opened PR [#3678](https://github.com/metabrainz/picard/pull/3678) in [metabrainz/picard](https://github.com/metabrainz/picard)
 2. Opened PR [#768](https://github.com/boa-dev/temporal/pull/768) in [boa-dev/temporal](https://github.com/boa-dev/temporal)
 3. Merged PR [#306](https://github.com/metabrainz/picard-docs/pull/306) in [metabrainz/picard-docs](https://github.com/metabrainz/picard-docs)
-4. Opened PR [#306](https://github.com/metabrainz/picard-docs/pull/306) in [metabrainz/picard-docs](https://github.com/metabrainz/picard-docs)
-5. Merged PR [#3619](https://github.com/metabrainz/picard/pull/3619) in [metabrainz/picard](https://github.com/metabrainz/picard)
 <!--END_SECTION:activity-->
 
 ## What I'm Doing
