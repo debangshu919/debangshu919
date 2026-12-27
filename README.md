@@ -13,7 +13,7 @@ I build backend services, CLIs, and contribute to open source projects. Mostly R
 <!--START_SECTION:stats-->
 [![2026 public commits](https://img.shields.io/badge/2026_public_commits-446-2DA44E?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3Adebangshu919+author-date%3A2026-01-01..2026-12-31&type=commits)
 [![all time public commits](https://img.shields.io/badge/all_time_public_commits-873-0969DA?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3Adebangshu919&type=commits)
-[![public PRs](https://img.shields.io/badge/public_PRs-56-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3Adebangshu919+is%3Apr&type=pullrequests)
+[![public PRs](https://img.shields.io/badge/public_PRs-57-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3Adebangshu919+is%3Apr&type=pullrequests)
 [![merged PRs](https://img.shields.io/badge/merged_PRs-48-1A7F37?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3Adebangshu919+is%3Apr+is%3Amerged&type=pullrequests)
 [![issues opened](https://img.shields.io/badge/issues_opened-12-D1242F?style=flat-square&logo=github&logoColor=white)](https://github.com/search?q=author%3Adebangshu919+is%3Aissue&type=issues)
 <!--END_SECTION:stats-->
@@ -53,9 +53,10 @@ I build backend services, CLIs, and contribute to open source projects. Mostly R
 ![GitHub Contribution Graph](https://gitlyy.vercel.app/api/contribution?username=debangshu919&hide_border=true)
 
 <!--START_SECTION:activity-->
-1. Opened PR [#1450](https://github.com/metabrainz/bookbrainz-site/pull/1450) in [metabrainz/bookbrainz-site](https://github.com/metabrainz/bookbrainz-site)
-2. Merged PR [#4945](https://github.com/apache/iggy/pull/4945) in [apache/iggy](https://github.com/apache/iggy)
-3. Opened PR [#3678](https://github.com/metabrainz/picard/pull/3678) in [metabrainz/picard](https://github.com/metabrainz/picard)
+1. Opened PR [#3949](https://github.com/metabrainz/musicbrainz-server/pull/3949) in [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server)
+2. Opened PR [#1450](https://github.com/metabrainz/bookbrainz-site/pull/1450) in [metabrainz/bookbrainz-site](https://github.com/metabrainz/bookbrainz-site)
+3. Merged PR [#4945](https://github.com/apache/iggy/pull/4945) in [apache/iggy](https://github.com/apache/iggy)
+4. Opened PR [#3678](https://github.com/metabrainz/picard/pull/3678) in [metabrainz/picard](https://github.com/metabrainz/picard)
 <!--END_SECTION:activity-->
 
 ## What I'm Doing
