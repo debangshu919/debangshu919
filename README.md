@@ -57,7 +57,6 @@ I build backend services, CLIs, and contribute to open source projects. Mostly R
 2. Merged PR [#3678](https://github.com/metabrainz/picard/pull/3678) in [metabrainz/picard](https://github.com/metabrainz/picard)
 3. Opened PR [#325](https://github.com/metabrainz/picard-docs/pull/325) in [metabrainz/picard-docs](https://github.com/metabrainz/picard-docs)
 4. Opened PR [#3949](https://github.com/metabrainz/musicbrainz-server/pull/3949) in [metabrainz/musicbrainz-server](https://github.com/metabrainz/musicbrainz-server)
-5. Opened PR [#1450](https://github.com/metabrainz/bookbrainz-site/pull/1450) in [metabrainz/bookbrainz-site](https://github.com/metabrainz/bookbrainz-site)
 <!--END_SECTION:activity-->
 
 ## What I'm Doing
